@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="660" viewBox="0 0 1080 660" role="img" aria-labelledby="title desc">
+  <title id="title">DeskPilot 系统架构</title>
+  <desc id="desc">手机浏览器和 Mac 管理窗口通过 HTTPS 连接 Mac 上的 FastAPI 服务。服务负责设备授权和任务调度，可选用 DeepSeek 识别脱敏指令。点播与会议由不同执行器处理，状态保存在本机 SQLite。</desc>
+  <defs>
+    <style>
+      text {font-family: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#143833}
+      .h {font-size:24px;font-weight:700}
+      .s {font-size:18px;fill:#486761}
+      .tag {font-size:17px;font-weight:600;letter-spacing:1px}
+      .box {fill:#fff;stroke:#c8d9d2;stroke-width:1.6}
+      .wire {fill:none;stroke:#497970;stroke-width:2.5;marker-end:url(#arrow);stroke-linejoin:round}
+      .icon {fill:none;stroke:#236858;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#497970"/></marker>
+  </defs>
+  <rect width="1080" height="660" rx="24" fill="#f5f5ee"/>
+  <path d="M48 217H690Q710 217 710 237V407Q710 429 732 429H1032Q1054 429 1054 451V612Q1054 634 1032 634H48Q26 634 26 612V239Q26 217 48 217Z" fill="#e6eee7" stroke="#b8cdc4" stroke-dasharray="7 6" stroke-width="2"/>
+  <text x="58" y="257" class="tag">Mac 本机</text>
+  <g transform="translate(42 36)">
+    <rect class="box" width="451" height="112" rx="16"/>
+    <rect x="24" y="23" width="66" height="66" rx="17" fill="#e8f3ec"/>
+    <g class="icon"><rect x="44" y="35" width="26" height="42" rx="5"/><path d="M54 70h6"/></g>
+    <text class="h" x="112" y="49">手机遥控器</text>
+    <text class="s" x="112" y="80">Safari · 发指令、确认、查看结果</text>
+  </g>
+  <g transform="translate(587 36)">
+    <rect class="box" width="451" height="112" rx="16"/>
+    <rect x="24" y="23" width="66" height="66" rx="17" fill="#e8f3ec"/>
+    <g class="icon"><rect x="35" y="37" width="44" height="31" rx="4"/><path d="M57 68v8m-11 0h22m-21-18v-5m10 5V45m10 13v-9"/></g>
+    <text class="h" x="112" y="49">Mac 管理窗口</text>
+    <text class="s" x="112" y="80">Chrome · 批准配对、查看当天统计</text>
+  </g>
+  <path class="wire" marker-start="url(#arrow)" d="M268 153V274"/>
+  <path class="wire" marker-start="url(#arrow)" d="M812 153V204H540V274"/>
+  <text class="s" x="285" y="188">同一 Wi-Fi · HTTPS</text>
+  <text class="s" x="826" y="188">仅本机访问</text>
+  <g transform="translate(60 280)">
+    <rect width="611" height="127" rx="17" fill="#153f3b"/>
+    <g transform="translate(30 32)" fill="none" stroke="#ffe09d" stroke-width="3" stroke-linecap="round"><rect width="62" height="25" rx="6"/><rect y="37" width="62" height="25" rx="6"/><path d="M13 12h2m-2 38h2M33 12h15M33 50h15"/></g>
+    <text x="119" y="52" font-size="26" font-weight="700" style="fill:#fffbed">FastAPI · 本地服务</text>
+    <text x="119" y="88" font-size="19" style="fill:#deeee8">静态网页　设备授权　指令校验　任务调度</text>
+  </g>
+  <path class="wire" marker-start="url(#arrow)" stroke-dasharray="5 5" d="M677 343H747"/>
+  <g transform="translate(753 276)">
+    <rect width="267" height="135" rx="16" fill="#fff5ec" stroke="#e5a890" stroke-width="2" stroke-dasharray="5 5"/>
+    <text class="h" x="21" y="39" style="fill:#ac381f">DeepSeek · 可选</text>
+    <text class="s" x="21" y="74">仅识别脱敏文本</text>
+    <text class="s" x="21" y="104">云端不执行桌面操作</text>
+  </g>
+  <path class="wire" d="M365 407V449H206V488"/>
+  <path class="wire" d="M365 449H540V488"/>
+  <path class="wire" marker-start="url(#arrow)" d="M628 413V449H874V488"/>
+  <g transform="translate(60 494)">
+    <rect class="box" width="292" height="113" rx="15"/>
+    <g class="icon" transform="translate(22 23)"><rect width="35" height="27" rx="5"/><path d="M14 8l9 6-9 5z"/></g>
+    <text class="h" x="74" y="45">视频点播</text><text class="s" x="22" y="83">猫眼榜单 · 哔哩哔哩播放</text>
+  </g>
+  <g transform="translate(394 494)">
+    <rect class="box" width="292" height="113" rx="15"/>
+    <g class="icon" style="stroke:#c73e20" transform="translate(22 24)"><rect width="24" height="24" rx="5"/><path d="M24 9l12-6v19l-12-6"/></g>
+    <text class="h" x="74" y="45">腾讯会议</text><text class="s" x="22" y="83">原生助手 · 加入或快速开会</text>
+  </g>
+  <g transform="translate(728 494)">
+    <rect class="box" width="292" height="113" rx="15"/>
+    <g class="icon" transform="translate(24 21)"><ellipse cx="16" cy="6" rx="16" ry="6"/><path d="M0 6v22c0 8 32 8 32 0V6M0 17c0 8 32 8 32 0"/></g>
+    <text class="h" x="74" y="45">SQLite</text><text class="s" x="22" y="83">配对状态 · 任务记录与耗时</text>
+  </g>
+</svg>

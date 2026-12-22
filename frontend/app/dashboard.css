@@ -1,0 +1,376 @@
+.wide header {
+  height: 76px;
+}
+.wide article {
+  border-radius: 16px;
+}
+.wide .pair {
+  margin: 0;
+  min-height: 0;
+}
+.paired {
+  background: #153f3b;
+  color: #fffaef;
+}
+.paired .panel,
+.overview,
+.metricTop,
+.metricTop h2,
+.legend,
+.legend > span,
+.breakdown summary,
+.explain {
+  display: flex;
+  align-items: center;
+}
+.paired .panel {
+  padding: 18px 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.paired .label {
+  font-weight: 500;
+  color: #b9dace;
+  letter-spacing: 0;
+}
+.paired .label svg {
+  width: 20px;
+  color: #ffe09d;
+}
+.paired h2 {
+  font-size: 20px;
+  letter-spacing: 0;
+  margin: 0;
+}
+.paired .pin {
+  margin: 0;
+  background: transparent;
+  padding: 0 0 0 16px;
+  border-radius: 0;
+  border-left: 1px solid #ffffff38;
+  color: #d3e8df;
+}
+.paired strong {
+  font-size: 16px;
+}
+.paired button {
+  margin: 0 0 0 auto;
+  min-height: 44px;
+  padding: 0 14px;
+  width: auto;
+  background: #ffffff0b;
+  border: 1px solid #ffffff50;
+  color: white;
+  font-size: 14px;
+}
+.paired button:hover {
+  background: #ffffff20;
+}
+.dashboard {
+  font-variant-numeric: tabular-nums;
+}
+.overview,
+.metricTop {
+  justify-content: space-between;
+  gap: 12px;
+}
+.overview {
+  margin: 26px 0 14px;
+}
+.overview > div {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.overview h1 {
+  font-size: 26px;
+}
+.overview span,
+.metricTop span,
+.numbers span,
+.legend,
+.explain {
+  font-size: 14px;
+  color: var(--muted);
+}
+.overview button {
+  width: auto;
+  min-width: 84px;
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  min-height: 44px;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.metric,
+.breakdown {
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+}
+.metricTop h2 {
+  margin: 0;
+  gap: 10px;
+  font-size: 19px;
+  letter-spacing: 0;
+}
+.metricTop svg {
+  color: #236452;
+  width: 22px;
+}
+.metric:nth-child(2) svg {
+  color: var(--hot);
+}
+.numbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 24px 0 20px;
+}
+.numbers > div + div {
+  border-left: 1px solid var(--line);
+  padding-left: 26px;
+}
+.numbers b {
+  display: block;
+  font-size: 36px;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+  margin: 4px 0;
+}
+.numbers em {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+}
+.numbers small {
+  margin: 0;
+}
+.segments {
+  display: flex;
+  gap: 3px;
+  background: #edf1ec;
+  height: 9px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.verified {
+  background: #238064;
+}
+.sent {
+  background: #4887ae;
+}
+.stopped {
+  background: #d8603b;
+}
+.pending {
+  background: #da9e28;
+}
+.running {
+  background: #8969af;
+}
+.legend {
+  margin-top: 14px;
+  gap: 7px 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.legend > span {
+  gap: 4px;
+}
+.legend > span > span {
+  height: 8px;
+  width: 8px;
+  border-radius: 3px;
+}
+.legend b,
+.metricTop b {
+  color: var(--ink);
+}
+.explain {
+  margin: 14px 2px 20px;
+  gap: 6px;
+}
+.explain svg {
+  flex-shrink: 0;
+}
+.breakdown {
+  padding-bottom: 8px;
+}
+.breakdown .metricTop {
+  margin-bottom: 14px;
+}
+.breakdown details {
+  border-top: 1px solid var(--line);
+}
+.breakdown summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 56px;
+  gap: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.breakdown summary::-webkit-details-marker {
+  display: none;
+}
+.breakdown summary > span {
+  background: #f1f4ee;
+  padding: 3px 9px;
+  border-radius: 6px;
+  color: #416159;
+  font-size: 13px;
+}
+.breakdown summary b {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 500;
+}
+.breakdown summary svg {
+  color: var(--muted);
+}
+.breakdown details[open] summary svg {
+  transform: rotate(180deg);
+}
+.breakdown summary:focus-visible {
+  outline: 3px solid #de7d27;
+  outline-offset: 1px;
+}
+.steps {
+  background: #f6f8f4;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+.steps p {
+  color: var(--ink);
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+.steps li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  padding: 9px 0;
+  font-size: 14px;
+}
+.steps li + li {
+  border-top: 1px solid var(--line);
+}
+.steps time {
+  margin-right: 6px;
+}
+.steps li span + span:before {
+  content: "→";
+  margin-right: 12px;
+  color: var(--muted);
+}
+.dashboard .warning,
+.nothing {
+  margin: 0 0 14px;
+}
+@media (max-width: 860px) {
+  .metric,
+  .breakdown {
+    padding: 18px;
+  }
+  .numbers > div + div {
+    padding-left: 14px;
+  }
+  .paired .panel {
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .paired .pin {
+    padding-left: 8px;
+  }
+}
+@media (max-width: 740px) {
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+  .paired .panel {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+  }
+  .paired .pin,
+  .paired button {
+    grid-column: 1/-1;
+    border-left: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .paired .pin {
+    justify-content: flex-start;
+  }
+  .paired button {
+    border: 1px solid #ffffff50;
+  }
+  .overview > div {
+    display: block;
+  }
+  .overview h1 {
+    font-size: 24px;
+    margin-bottom: 4px;
+  }
+  .overview span,
+  .legend {
+    font-size: 13px;
+  }
+  .numbers {
+    margin: 18px 0;
+  }
+  .numbers b {
+    font-size: 30px;
+  }
+  .numbers small {
+    font-size: 12px;
+  }
+  .explain {
+    align-items: flex-start;
+  }
+  .explain svg {
+    margin-top: 3px;
+  }
+  .wide .panel:not(.paired .panel) {
+    padding: 20px;
+  }
+  .address {
+    overflow-wrap: anywhere;
+  }
+  .breakdown summary {
+    gap: 8px;
+  }
+  .steps li {
+    flex-direction: column;
+  }
+  .steps li span + span:before {
+    content: none;
+  }
+}
+@media (max-width: 360px) {
+  .metric,
+  .breakdown {
+    padding: 14px 12px;
+  }
+  .metricTop h2 {
+    font-size: 17px;
+    gap: 6px;
+  }
+  .numbers > div + div {
+    padding-left: 8px;
+  }
+  .paired h2 {
+    font-size: 17px;
+  }
+  .breakdown summary {
+    font-size: 14px;
+  }
+  .overview span {
+    font-size: 12px;
+  }
+}

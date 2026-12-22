@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 48 48"
+      width="42"
+      height="42"
+      aria-hidden="true"
+      fill="none"
+      stroke="#e35230"
+      stroke-width="3.2"
+      stroke-linecap="round"
+    >
+      <path d="M21 19Q18 8 12 6M27 19Q30 8 36 6M20 31Q9 31 8 23M28 31Q39 31 40 23M19 36L12 39M29 36L36 39" />
+      <path
+        fill="#e35230"
+        stroke="none"
+        d="M17 26q0-9 7-9t7 9l-3 11 4 7-8-2-8 2 4-7zM4 9l5 9 5-6q6 15-6 14Q-2 25 4 9m40 0-5 9-5-6q-6 15 6 14 10-1 4-17"
+      />
+      <path stroke="white" d="M21 25h.2M27 25h.2" />
+    </svg>
