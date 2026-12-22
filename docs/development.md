@@ -1,6 +1,6 @@
 # DeskPilot 开发指南
 
-[返回项目主页](../README.zh-CN.md) · [查看架构图](../media/architecture.svg)
+[返回项目主页](../README.md) · [查看架构图](../media/architecture.svg)
 
 ## 从哪里开始
 
@@ -67,7 +67,7 @@ DeskPilot/
 
 ## 测试和排错
 
-先按[快速开始](../README.zh-CN.md#start)安装依赖并构建前端。以下命令在项目根目录执行。
+先按[快速开始](../README.md#start)安装依赖并构建前端。以下命令在项目根目录执行。
 
 ```bash
 (cd backend && .venv/bin/python -m pytest -q)
